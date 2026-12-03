@@ -1,0 +1,6 @@
+# Copy to terraform.tfvars and fill in. terraform.tfvars is not committed.
+subscription_id = "00000000-0000-0000-0000-000000000000"
+location        = "eastus2"
+prefix          = "rbassist"
+environment     = "dev"
+search_sku      = "free"

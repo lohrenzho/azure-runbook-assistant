@@ -1,0 +1,10 @@
+# Terraform working files
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfplan
+
+# Your real settings stay on your machine (the .example files are committed)
+*.tfvars
+backend.hcl
